@@ -3,299 +3,299 @@
     "AdGuard DNS Filter": {
       "url": "https://v.firebog.net/hosts/AdguardDNS.txt",
       "content_hash": "3f3f26e38104331e14a6848ade2d46f70c8335ca9ad63e70ad788d3a1d4d7606",
-      "last_fetch_date": "2026-11-29T07:41:46.182432269Z",
+      "last_fetch_date": "2026-12-06T11:11:53.957221982Z",
       "last_changed_date": "2026-11-19T23:21:52.441601796Z",
-      "fetch_count": 3,
+      "fetch_count": 4,
       "change_count": 1,
       "metadata": {
         "candidate_reasons": [],
         "domain_count": 190477,
         "removal_candidate": false,
-        "unique_contribution": 95087
+        "unique_contribution": 96026
       }
     },
     "Cyber Threat Coalition Malware": {
       "url": "https://lists.cyberhost.uk/malware.txt",
-      "content_hash": "f877375dd40e644ab12eaad0941d3674fb2471f8a0191399eb77fb943c1c190b",
-      "last_fetch_date": "2026-11-29T07:41:46.182432269Z",
-      "last_changed_date": "2026-11-29T07:41:46.182432269Z",
-      "fetch_count": 3,
-      "change_count": 2,
+      "content_hash": "43063535a8f208f7887ea4faec1ea4ea6c2c7dc62db3f8bb08ee277540c8d201",
+      "last_fetch_date": "2026-12-06T11:11:53.957221982Z",
+      "last_changed_date": "2026-12-06T11:11:53.957221982Z",
+      "fetch_count": 4,
+      "change_count": 3,
       "metadata": {
         "candidate_reasons": [],
-        "domain_count": 101968,
+        "domain_count": 103267,
         "removal_candidate": false,
-        "unique_contribution": 71774
+        "unique_contribution": 72528
       }
     },
     "DandelionSprout Anti-Malware": {
       "url": "https://raw.githubusercontent.com/DandelionSprout/adfilt/master/Alternate%20versions%20Anti-Malware%20List/AntiMalwareHosts.txt",
       "content_hash": "0bd7684ff68c5b1f40d1a4e69ced16e398bfae78f69e74005896bb835e5b5ce2",
-      "last_fetch_date": "2026-11-29T07:41:46.182432269Z",
+      "last_fetch_date": "2026-12-06T11:11:53.957221982Z",
       "last_changed_date": "2026-11-29T07:41:46.182432269Z",
-      "fetch_count": 3,
+      "fetch_count": 4,
       "change_count": 2,
       "metadata": {
         "candidate_reasons": [],
         "domain_count": 12279,
         "removal_candidate": false,
-        "unique_contribution": 4210
+        "unique_contribution": 4465
       }
     },
     "EasyPrivacy": {
       "url": "https://v.firebog.net/hosts/Easyprivacy.txt",
       "content_hash": "0288b7c7e1c8bd720266c925b44e428a7a435e36cda758251fde1d1666cfb847",
-      "last_fetch_date": "2026-11-29T07:41:46.182432269Z",
+      "last_fetch_date": "2026-12-06T11:11:53.957221982Z",
       "last_changed_date": "2026-11-19T23:21:52.441601796Z",
-      "fetch_count": 3,
+      "fetch_count": 4,
       "change_count": 1,
       "metadata": {
         "candidate_reasons": [],
         "domain_count": 43261,
         "removal_candidate": false,
-        "unique_contribution": 12560
+        "unique_contribution": 12545
       }
     },
     "First-Party Trackers": {
       "url": "https://hostfiles.frogeye.fr/firstparty-trackers-hosts.txt",
-      "content_hash": "ef686cbc9e45a3400c8d6f4adf802f7e98014d04438e8ed29fe54abc7b15acd0",
-      "last_fetch_date": "2026-11-29T07:41:46.182432269Z",
-      "last_changed_date": "2026-11-29T07:41:46.182432269Z",
-      "fetch_count": 3,
-      "change_count": 2,
+      "content_hash": "5f46103e8caf77de84e35389c48cdc7fde1f0e9eb607fa3a318fbebb017b5ad8",
+      "last_fetch_date": "2026-12-06T11:11:53.957221982Z",
+      "last_changed_date": "2026-12-06T11:11:53.957221982Z",
+      "fetch_count": 4,
+      "change_count": 3,
       "metadata": {
         "candidate_reasons": [],
-        "domain_count": 15175,
+        "domain_count": 15108,
         "removal_candidate": false,
-        "unique_contribution": 11969
+        "unique_contribution": 11516
       }
     },
     "HaGeZi DGA 30 Days": {
       "url": "https://raw.githubusercontent.com/hagezi/nrd/main/adblock/dga30.txt",
-      "content_hash": "619dfc1d3df8f35fc03a7d5789bda13ffafaf625be66c743a9b7679b0c606e8a",
-      "last_fetch_date": "2026-11-29T07:41:46.182432269Z",
-      "last_changed_date": "2026-11-29T07:41:46.182432269Z",
-      "fetch_count": 3,
-      "change_count": 2,
+      "content_hash": "81c14df4fc8f0ce45a07c1d656adca5c2470308ddb72e176d424ca6edf877ad7",
+      "last_fetch_date": "2026-12-06T11:11:53.957221982Z",
+      "last_changed_date": "2026-12-06T11:11:53.957221982Z",
+      "fetch_count": 4,
+      "change_count": 3,
       "metadata": {
         "candidate_reasons": [],
-        "domain_count": 2512127,
+        "domain_count": 2603070,
         "removal_candidate": false,
-        "unique_contribution": 2449044
+        "unique_contribution": 2562031
       }
     },
     "HaGeZi Multi-pro Extended": {
       "url": "https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/adblock/pro.txt",
-      "content_hash": "6fa1b097c56c0a3473ff34a7d527e147518e0316ec6e04c3c13a9a0f3b307b62",
-      "last_fetch_date": "2026-11-29T07:41:46.182432269Z",
-      "last_changed_date": "2026-11-29T07:41:46.182432269Z",
-      "fetch_count": 3,
-      "change_count": 2,
+      "content_hash": "f267055e3081cb779fc6546cbd4616e43eaed968cba2230d08886e3e51dd921d",
+      "last_fetch_date": "2026-12-06T11:11:53.957221982Z",
+      "last_changed_date": "2026-12-06T11:11:53.957221982Z",
+      "fetch_count": 4,
+      "change_count": 3,
       "metadata": {
         "candidate_reasons": [],
-        "domain_count": 238588,
+        "domain_count": 235043,
         "removal_candidate": false,
-        "unique_contribution": 93402
+        "unique_contribution": 90645
       }
     },
     "HaGeZi NSFW": {
       "url": "https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/adblock/nsfw.txt",
-      "content_hash": "48eda7001da7e1bbbd0848a0ed25687498b5a02943f4eee2d725ae1d5e4f835a",
-      "last_fetch_date": "2026-11-29T07:41:46.182432269Z",
-      "last_changed_date": "2026-11-29T07:41:46.182432269Z",
-      "fetch_count": 3,
-      "change_count": 2,
+      "content_hash": "ac3383c56c04060d6f79253f0bc0465bd2d79a1ddf85466f21db827bf313cdb2",
+      "last_fetch_date": "2026-12-06T11:11:53.957221982Z",
+      "last_changed_date": "2026-12-06T11:11:53.957221982Z",
+      "fetch_count": 4,
+      "change_count": 3,
       "metadata": {
         "candidate_reasons": [],
-        "domain_count": 102893,
+        "domain_count": 103988,
         "removal_candidate": false,
-        "unique_contribution": 24474
+        "unique_contribution": 28111
       }
     },
     "HaGeZi Threat Intelligence": {
       "url": "https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/adblock/tif.txt",
-      "content_hash": "058c69440563e62c194c75d4937457de1e78f7b1b62cde9b4379c93ecc09589b",
-      "last_fetch_date": "2026-11-29T07:41:46.182432269Z",
-      "last_changed_date": "2026-11-29T07:41:46.182432269Z",
-      "fetch_count": 3,
-      "change_count": 2,
+      "content_hash": "800933427053d4b40a4987e7fd5499c732a3623c65654f41bc710c3cc93b5e24",
+      "last_fetch_date": "2026-12-06T11:11:53.957221982Z",
+      "last_changed_date": "2026-12-06T11:11:53.957221982Z",
+      "fetch_count": 4,
+      "change_count": 3,
       "metadata": {
         "candidate_reasons": [],
-        "domain_count": 875232,
+        "domain_count": 829074,
         "removal_candidate": false,
-        "unique_contribution": 619151
+        "unique_contribution": 619777
       }
     },
     "KADhosts": {
       "url": "https://raw.githubusercontent.com/PolishFiltersTeam/KADhosts/master/KADhosts.txt",
-      "content_hash": "0a8202483e0d6ab44c9a1a11e8aeca4ce72aadda1bcba10974e3fa127fbe5341",
-      "last_fetch_date": "2026-11-29T07:41:46.182432269Z",
-      "last_changed_date": "2026-11-29T07:41:46.182432269Z",
-      "fetch_count": 3,
-      "change_count": 2,
+      "content_hash": "88d5fcac0ca397a99869967c0373222326e5423fab4659b25f0c1c7248fa9204",
+      "last_fetch_date": "2026-12-06T11:11:53.957221982Z",
+      "last_changed_date": "2026-12-06T11:11:53.957221982Z",
+      "fetch_count": 4,
+      "change_count": 3,
       "metadata": {
         "candidate_reasons": [],
-        "domain_count": 50950,
+        "domain_count": 52819,
         "removal_candidate": false,
-        "unique_contribution": 9025
+        "unique_contribution": 12510
       }
     },
     "OISD Big List": {
       "url": "https://big.oisd.nl",
-      "content_hash": "e20322c82ea356d53ed01519ad31f24ed14638e9983621835e1fe635263034c2",
-      "last_fetch_date": "2026-11-29T07:41:46.182432269Z",
-      "last_changed_date": "2026-11-29T07:41:46.182432269Z",
-      "fetch_count": 3,
-      "change_count": 2,
+      "content_hash": "82bf4b043523c33340a5c008f433530859a330999001e7cd51c01fc6f498eb27",
+      "last_fetch_date": "2026-12-06T11:11:53.957221982Z",
+      "last_changed_date": "2026-12-06T11:11:53.957221982Z",
+      "fetch_count": 4,
+      "change_count": 3,
       "metadata": {
         "candidate_reasons": [],
-        "domain_count": 219346,
+        "domain_count": 213977,
         "removal_candidate": false,
-        "unique_contribution": 20663
+        "unique_contribution": 23579
       }
     },
     "OISD NSFW": {
       "url": "https://nsfw.oisd.nl",
-      "content_hash": "696b4562f99c8d5787b0116e3b785d731ff29ff8374c496d9e0f389941d1bade",
-      "last_fetch_date": "2026-11-29T07:41:46.182432269Z",
-      "last_changed_date": "2026-11-29T07:41:46.182432269Z",
-      "fetch_count": 3,
-      "change_count": 3,
+      "content_hash": "c67bb2854444a11824744313929d0557c88ffac08fed27d346960d15868800b2",
+      "last_fetch_date": "2026-12-06T11:11:53.957221982Z",
+      "last_changed_date": "2026-12-06T11:11:53.957221982Z",
+      "fetch_count": 4,
+      "change_count": 4,
       "metadata": {
         "candidate_reasons": [],
-        "domain_count": 494520,
+        "domain_count": 441380,
         "removal_candidate": false,
-        "unique_contribution": 310791
+        "unique_contribution": 269055
       }
     },
     "Phishing Hosts": {
       "url": "https://malware-filter.gitlab.io/malware-filter/phishing-filter-hosts.txt",
-      "content_hash": "fd0d61cba7144ed70552eef11bf97813d1accce2030c7c320b97a99b15a89aa8",
-      "last_fetch_date": "2026-11-29T07:41:46.182432269Z",
-      "last_changed_date": "2026-11-29T07:41:46.182432269Z",
-      "fetch_count": 3,
-      "change_count": 2,
+      "content_hash": "a9999890c9fb9f22a9d1e02dfab13f89b7cad1fe0f0e6d7b8cd0c156ea0c59b8",
+      "last_fetch_date": "2026-12-06T11:11:53.957221982Z",
+      "last_changed_date": "2026-12-06T11:11:53.957221982Z",
+      "fetch_count": 4,
+      "change_count": 3,
       "metadata": {
         "candidate_reasons": [],
-        "domain_count": 16146,
+        "domain_count": 16039,
         "removal_candidate": false,
-        "unique_contribution": 1625
+        "unique_contribution": 1591
       }
     },
     "Prigent Ads": {
       "url": "https://v.firebog.net/hosts/Prigent-Ads.txt",
       "content_hash": "0eda34105809443c4305a27c2887bcdc898e3197da73c7186fd0356d8954f40d",
-      "last_fetch_date": "2026-11-29T07:41:46.182432269Z",
+      "last_fetch_date": "2026-12-06T11:11:53.957221982Z",
       "last_changed_date": "2026-11-19T23:21:52.441601796Z",
-      "fetch_count": 3,
+      "fetch_count": 4,
       "change_count": 1,
       "metadata": {
         "candidate_reasons": [],
         "domain_count": 4269,
         "removal_candidate": false,
-        "unique_contribution": 1308
+        "unique_contribution": 1315
       }
     },
     "Prigent Adult": {
       "url": "https://v.firebog.net/hosts/Prigent-Adult.txt",
       "content_hash": "bf1454bbbf900b6516b15c6a1b075b227a2325f680a906254609b58eb36968dc",
-      "last_fetch_date": "2026-11-29T07:41:46.182432269Z",
+      "last_fetch_date": "2026-12-06T11:11:53.957221982Z",
       "last_changed_date": "2026-11-19T23:21:52.441601796Z",
-      "fetch_count": 3,
+      "fetch_count": 4,
       "change_count": 1,
       "metadata": {
         "candidate_reasons": [],
         "domain_count": 4590338,
         "removal_candidate": false,
-        "unique_contribution": 4433796
+        "unique_contribution": 4441476
       }
     },
     "Prigent Crypto": {
       "url": "https://v.firebog.net/hosts/Prigent-Crypto.txt",
       "content_hash": "cffbd6b5ed524f6dbd73d1fe4f8ab6bb8307f848dbc7edcbaad78cd38a974f05",
-      "last_fetch_date": "2026-11-29T07:41:46.182432269Z",
+      "last_fetch_date": "2026-12-06T11:11:53.957221982Z",
       "last_changed_date": "2026-11-19T23:21:52.441601796Z",
-      "fetch_count": 3,
+      "fetch_count": 4,
       "change_count": 1,
       "metadata": {
         "candidate_reasons": [],
         "domain_count": 11489,
         "removal_candidate": false,
-        "unique_contribution": 9443
+        "unique_contribution": 9438
       }
     },
     "RPiList Malware": {
       "url": "https://v.firebog.net/hosts/RPiList-Malware.txt",
       "content_hash": "0c68d4a0deb0c68e1caffd11153ad98c7485c9db706459166d87e0928b5eb7ee",
-      "last_fetch_date": "2026-11-29T07:41:46.182432269Z",
+      "last_fetch_date": "2026-12-06T11:11:53.957221982Z",
       "last_changed_date": "2026-11-19T23:21:52.441601796Z",
-      "fetch_count": 3,
+      "fetch_count": 4,
       "change_count": 1,
       "metadata": {
         "candidate_reasons": [],
         "domain_count": 761608,
         "removal_candidate": false,
-        "unique_contribution": 580481
+        "unique_contribution": 574040
       }
     },
     "RPiList Phishing": {
       "url": "https://v.firebog.net/hosts/RPiList-Phishing.txt",
       "content_hash": "f7ddbcb7d8cb3a11893feaba2896a597bd9a09451bc638bf374446f14087af71",
-      "last_fetch_date": "2026-11-29T07:41:46.182432269Z",
+      "last_fetch_date": "2026-12-06T11:11:53.957221982Z",
       "last_changed_date": "2026-11-19T23:21:52.441601796Z",
-      "fetch_count": 3,
+      "fetch_count": 4,
       "change_count": 1,
       "metadata": {
         "candidate_reasons": [],
         "domain_count": 153858,
         "removal_candidate": false,
-        "unique_contribution": 12352
+        "unique_contribution": 12188
       }
     },
     "SNAFU": {
       "url": "https://raw.githubusercontent.com/RooneyMcNibNug/pihole-stuff/master/SNAFU.txt",
-      "content_hash": "f519439d075760525afbf5881d237b750259aa77da2d93dfba47c2e822e9e1b5",
-      "last_fetch_date": "2026-11-29T07:41:46.182432269Z",
-      "last_changed_date": "2026-11-29T07:41:46.182432269Z",
-      "fetch_count": 3,
-      "change_count": 2,
+      "content_hash": "8cda84d5c6dd9b550cceb2b3e2846ce0e58c2431b4819fa4687280bdb746e7d6",
+      "last_fetch_date": "2026-12-06T11:11:53.957221982Z",
+      "last_changed_date": "2026-12-06T11:11:53.957221982Z",
+      "fetch_count": 4,
+      "change_count": 3,
       "metadata": {
         "candidate_reasons": [],
-        "domain_count": 75978,
+        "domain_count": 75979,
         "removal_candidate": false,
-        "unique_contribution": 73168
+        "unique_contribution": 73162
       }
     },
     "Steven Black's Unified Hosts": {
       "url": "https://raw.githubusercontent.com/StevenBlack/hosts/master/hosts",
-      "content_hash": "0f8f25f4f0425a6c157171a1a6b7a7546b1e5b811287f31626e4eb6c374d1466",
-      "last_fetch_date": "2026-11-29T07:41:46.182432269Z",
-      "last_changed_date": "2026-11-29T07:41:46.182432269Z",
-      "fetch_count": 3,
-      "change_count": 2,
+      "content_hash": "cc5dc3789a79e52e5db1e4c961d2c90688d9814f78a8635e77e967b637908e84",
+      "last_fetch_date": "2026-12-06T11:11:53.957221982Z",
+      "last_changed_date": "2026-12-06T11:11:53.957221982Z",
+      "fetch_count": 4,
+      "change_count": 3,
       "metadata": {
         "candidate_reasons": [],
-        "domain_count": 81684,
+        "domain_count": 80609,
         "removal_candidate": false,
-        "unique_contribution": 18527
+        "unique_contribution": 24329
       }
     },
     "hostsVN": {
       "url": "https://raw.githubusercontent.com/bigdargon/hostsVN/master/hosts",
       "content_hash": "7baa12f6ab1d4ce64c5f21e3b8b210e02893f02c18ee788eeb5ae5b7cd0ce62e",
-      "last_fetch_date": "2026-11-29T07:41:46.182432269Z",
+      "last_fetch_date": "2026-12-06T11:11:53.957221982Z",
       "last_changed_date": "2026-11-19T23:21:52.441601796Z",
-      "fetch_count": 3,
+      "fetch_count": 4,
       "change_count": 1,
       "metadata": {
         "candidate_reasons": [],
         "domain_count": 18607,
         "removal_candidate": false,
-        "unique_contribution": 6306
+        "unique_contribution": 6318
       }
     }
   },
-  "last_analysis": "2026-11-29T07:41:46.182432269Z",
-  "analysis_count": 3,
+  "last_analysis": "2026-12-06T11:11:53.957221982Z",
+  "analysis_count": 4,
   "skipped_analyses": 0
 }
